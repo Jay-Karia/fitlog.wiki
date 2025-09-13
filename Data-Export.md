@@ -1,6 +1,3 @@
-
-# Data Export
-
 This page explains how to export and import your workout data with Fitlog.
 
 ## Exporting Data

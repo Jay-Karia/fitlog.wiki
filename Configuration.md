@@ -1,5 +1,3 @@
-# Configuration
-
 This page explains how to configure Fitlog to suit your preferences.
 
 ## Configuration File

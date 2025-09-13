@@ -1,5 +1,3 @@
-# Exercise Management
-
 This page explains how to create, list, and manage exercises in Fitlog.
 
 ## Exercise Types

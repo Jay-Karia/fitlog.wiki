@@ -1,5 +1,3 @@
-# Installation
-
 This page guides you through the installation process for Fitlog.
 
 ## Prerequisites

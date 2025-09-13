@@ -1,5 +1,3 @@
-# Commands Reference
-
 This page provides a comprehensive reference for all Fitlog commands.
 
 ## General Commands

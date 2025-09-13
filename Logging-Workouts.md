@@ -1,5 +1,3 @@
-# Logging Workouts
-
 This page explains how to log your workouts using Fitlog.
 
 ## Basic Workout Logging

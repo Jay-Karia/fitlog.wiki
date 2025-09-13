@@ -1,5 +1,3 @@
-# Quick Start
-
 This page will help you get started with Fitlog quickly.
 
 ## Initialize Fitlog
