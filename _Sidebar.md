@@ -1,7 +1,7 @@
 # Navigation
 
 - [Home](./Home)
-- **User Guides**
+- **Guides**
   - [Installation](./Installation)
   - [Quick Start](./Quick-Start)
   - [Commands Reference](./Commands)
