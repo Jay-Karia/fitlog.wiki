@@ -6,31 +6,38 @@ This page explains how to create, list, and manage exercises in Fitlog.
 
 Fitlog supports different types of exercises:
 
-- **Sets-based exercises**: Traditional strength exercises like bench press or squats
+- **Sets-based exercises**: Traditional strength exercises like bench press
 - **Time-based exercises**: Endurance exercises like running or planks
+- **Bodyweight exercises**: Exercises that use body weight, like push-ups or pull-ups
 
 ## Creating Exercises
 
 To create a new exercise:
 
 ```bash
-fitlog create "Exercise Name" shortcut [type]
+fitlog create "Exercise Name" shortcut [options]
 ```
 
 Where:
 
 - `Exercise Name` is the full name of the exercise
 - `shortcut` is a short code for quick reference
-- `type` (optional) is either `sets` (default) or `time`
+- `type` (optional) is either `sets` (default) or `time` or `body`
 
 Examples:
 
 ```bash
 # Create a sets-based exercise
-fitlog create "Bench Press" bp sets
+fitlog create "Bench Press" bp --type sets
 
 # Create a time-based exercise
-fitlog create "Treadmill" tm time
+fitlog create "Treadmill" tm --type time
+
+# Create a bodyweight exercise
+fitlog create "Push-Ups" pu --type body
+
+# Create an exercise with description
+fitlog create "Incline Bench Press" ibp --desc "Use incline bench"
 ```
 
 ## Listing Exercises
@@ -38,7 +45,7 @@ fitlog create "Treadmill" tm time
 To see all your exercises:
 
 ```bash
-fitlog list
+fitlog show exercise --all
 ```
 
 This will show a table with all exercises, their shortcuts, and types.
@@ -48,13 +55,13 @@ This will show a table with all exercises, their shortcuts, and types.
 To remove an exercise:
 
 ```bash
-fitlog remove exercise <shortcut>
+fitlog remove exercise [options]
 ```
 
 Example:
 
 ```bash
-fitlog remove exercise bp
+fitlog remove exercise --id 3
 ```
 
 ## Exercise Properties
@@ -65,14 +72,7 @@ Each exercise has the following properties:
 - **Name**: Full name of the exercise
 - **Shortcut**: Short code for quick reference
 - **Description**: Optional description
-- **Type**: Either `sets` or `time`
-
-## Best Practices
-
-- Use meaningful names for exercises
-- Choose intuitive shortcuts (2-3 letters)
-- Group similar exercises with similar shortcuts (e.g., `bp` for bench press, `ibp` for incline bench press)
-- Use descriptions to specify equipment or form notes
+- **Type**: Either `sets` or `time` or `body`
 
 ---
 

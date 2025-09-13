@@ -8,7 +8,7 @@ This page explains how to export and import your workout data with Fitlog.
 To export all your data to a JSON file:
 
 ```bash
-fitlog export [filename]
+fitlog export [options]
 ```
 
 If no filename is provided, it will create `fitlog_export.json` in the current directory.
@@ -16,7 +16,7 @@ If no filename is provided, it will create `fitlog_export.json` in the current d
 Example:
 
 ```bash
-fitlog export my_workouts.json
+fitlog export --file my_workouts.json
 ```
 
 ## What Gets Exported
@@ -82,23 +82,6 @@ Example:
 ```bash
 fitlog import my_workouts.json
 ```
-
-## Use Cases for Import/Export
-
-- Backing up your data
-- Transferring data between computers
-- Sharing workout routines with others
-- Migrating from other fitness tracking apps
-
-## CSV Export
-
-In addition to JSON, you can export your data to CSV format:
-
-```bash
-fitlog export --format csv
-```
-
-This will create separate CSV files for exercises and workouts in the `.fitlog` directory.
 
 ---
 

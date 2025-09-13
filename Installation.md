@@ -9,7 +9,7 @@ This page guides you through the installation process for Fitlog.
 - Make utility
 - Git (optional, for downloading the source code)
 
-## Installation Steps
+## Manual Installation
 
 ### Step 1: Clone the Repository
 
@@ -24,21 +24,9 @@ cd fitlog
 make
 ```
 
-### Step 3: Install the Binary
+## Installer
 
-```bash
-make install
-```
-
-### Step 4: Verify Installation
-
-```bash
-fitlog --version
-```
-
-## Manual Installation
-
-If you prefer not to use the automated installation, you can follow these manual steps...
+You can download and run the latest `fitlog-{version}.exe` from the [releases page](https://github.com/Jay-Karia/fitlog/releases).
 
 ---
 

@@ -17,17 +17,17 @@ This will create a `.fitlog` directory in your home folder to store your workout
 To add your first exercise:
 
 ```bash
-fitlog create "Push Ups" pu
+fitlog create "Bench Press" bp
 ```
 
-This creates an exercise named "Push Ups" with the shortcut "pu".
+This creates an exercise named "Bench Press" with the shortcut "bp".
 
 ## Log Your First Workout
 
 Now you can log your workout:
 
 ```bash
-fitlog add pu --sets 3 --reps 10
+fitlog add bp --sets 3 --reps 10 --weight 5
 ```
 
 ## View Your Progress
@@ -35,7 +35,7 @@ fitlog add pu --sets 3 --reps 10
 To view your recent workouts:
 
 ```bash
-fitlog show recent
+fitlog show log --last 5
 ```
 
 ## Next Steps
