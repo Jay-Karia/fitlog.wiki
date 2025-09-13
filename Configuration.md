@@ -63,7 +63,3 @@ time_unit=s
 ---
 
 [Back to Home](./Home) | [Previous: Commands Reference](./Commands) | [Next: Exercise Management](./Exercise-Management)
-
----
-
-*This documentation is part of [Fitlog](https://github.com/Jay-Karia/fitlog) - A lightweight CLI workout tracker*

@@ -77,7 +77,3 @@ Each exercise has the following properties:
 ---
 
 [Back to Home](./Home) | [Previous: Configuration](./Configuration) | [Next: Logging Workouts](./Logging-Workouts)
-
----
-
-*This documentation is part of [Fitlog](https://github.com/Jay-Karia/fitlog) - A lightweight CLI workout tracker*

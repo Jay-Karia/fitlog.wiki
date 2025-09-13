@@ -103,7 +103,3 @@ This will create separate CSV files for exercises and workouts in the `.fitlog` 
 ---
 
 [Back to Home](./Home) | [Previous: Logging Workouts](./Logging-Workouts)
-
----
-
-*This documentation is part of [Fitlog](https://github.com/Jay-Karia/fitlog) - A lightweight CLI workout tracker*

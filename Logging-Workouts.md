@@ -85,7 +85,3 @@ fitlog add run --time 20 --notes "Easy pace"
 ---
 
 [Back to Home](./Home) | [Previous: Exercise Management](./Exercise-Management) | [Next: Data Export](./Data-Export)
-
----
-
-*This documentation is part of [Fitlog](https://github.com/Jay-Karia/fitlog) - A lightweight CLI workout tracker*

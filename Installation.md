@@ -43,7 +43,3 @@ If you prefer not to use the automated installation, you can follow these manual
 ---
 
 [Back to Home](./Home) | [Next: Quick Start](./Quick-Start)
-
----
-
-*This documentation is part of [Fitlog](https://github.com/Jay-Karia/fitlog) - A lightweight CLI workout tracker*

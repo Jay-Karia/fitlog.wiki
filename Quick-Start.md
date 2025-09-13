@@ -52,7 +52,3 @@ Check out the [Commands Reference](./Commands) for a complete list of available 
 ---
 
 [Back to Home](./Home) | [Previous: Installation](./Installation) | [Next: Commands Reference](./Commands)
-
----
-
-*This documentation is part of [Fitlog](https://github.com/Jay-Karia/fitlog) - A lightweight CLI workout tracker*

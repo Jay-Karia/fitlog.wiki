@@ -48,7 +48,3 @@ Each command supports additional options. Use `fitlog <command> --help` to see c
 ---
 
 [Back to Home](./Home) | [Previous: Quick Start](./Quick-Start) | [Next: Configuration](./Configuration)
-
----
-
-*This documentation is part of [Fitlog](https://github.com/Jay-Karia/fitlog) - A lightweight CLI workout tracker*
