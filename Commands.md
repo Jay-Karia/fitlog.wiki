@@ -14,8 +14,8 @@ This page provides a comprehensive reference for all Fitlog commands.
 | Command | Description | Options | Example |
 |---------|-------------|---------|---------|
 | `create` | Create a new exercise | `--desc`, `--type`, `--help` | `fitlog create "Bench Press" bp --type sets` |
-| `show exercise` | Display all exercises | `--id`, `--help` | `fitlog show exercise` |
-| `remove exercise` | Remove an exercise | `--id`, `--force`, `--help` | `fitlog remove exercise bp` |
+| `show exercise` | Display exercises | `--id`, `--help` | `fitlog show exercise --id 3` |
+| `remove exercise` | Remove an exercise | `--id`, `--force`, `--help` | `fitlog remove exercise --id 3` |
 
 ## Workout Logging
 
@@ -45,8 +45,13 @@ This page provides a comprehensive reference for all Fitlog commands.
 Initializes the fitlog CLI, creating necessary directories and configuration files. It should be run before using any other commands.
 
 ```bash
-fitlog init [--help]
+fitlog init [options]
 ```
+
+Options:
+- `--help`: Show help information for the `init` command
+- `--version`: Show version information
+- `--dir`: Print the path to the `.fitlog` directory
 
 ### create
 

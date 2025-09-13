@@ -1,13 +1,13 @@
 This page guides you through the installation process for Fitlog.
 
-## Prerequisites
+## Manual Installation
 
-- A computer running Windows, macOS, or Linux
+### Prerequisites
+
+- A computer running Windows
 - C compiler (GCC recommended)
 - Make utility
 - Git (optional, for downloading the source code)
-
-## Manual Installation
 
 ### Step 1: Clone the Repository
 
