@@ -18,6 +18,5 @@ This is the roadmap for Fitlog, outlining planned features and improvements.
 - [ ] Add `fitlog edit log` command to modify existing workout entries
 - [ ] Add `fitlog edit exercise` command to modify existing exercises
 - [ ] Add `fitlog nuke` command to delete all data
-- [ ] Add `fitlog stats` command to show exercise statistics (with graphs )
 - [ ] Add --date option to `fitlog show` command to filter logs by specific date
 - [ ] Various bug fixes
