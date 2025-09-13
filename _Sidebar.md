@@ -10,5 +10,4 @@
   - [Logging Workouts](./Logging-Workouts)
   - [Data Export](./Data-Export)
 - **Resources**
-  - [Contributing](./Contributing)
   - [Roadmap](./Roadmap)
