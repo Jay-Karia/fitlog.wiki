@@ -9,11 +9,6 @@
   - [Exercise Management](./Exercise-Management)
   - [Logging Workouts](./Logging-Workouts)
   - [Data Export](./Data-Export)
-- **Developer Docs**
-  - [Code Structure](./Code-Structure)
-  - [Contributing](./Contributing)
-  - [API Documentation](./API-Docs)
 - **Resources**
-  - [FAQ](./FAQ)
-  - [Troubleshooting](./Troubleshooting)
-  - [Doc Site Guide](./Doc-Site-Guide)
+  - [Contributing](./Contributing)
+  - [Roadmap](./Roadmap)
