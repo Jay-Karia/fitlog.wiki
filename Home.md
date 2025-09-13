@@ -14,17 +14,18 @@ To start using Fitlog, check out our [Installation Guide](./Installation.md) and
 git clone https://github.com/Jay-Karia/fitlog.git
 cd fitlog
 make
-make install
 
 # Initialize fitlog
-fitlog init
+./dist/fitlog init
 
 # Create your first exercise
-fitlog create "Bench Press" bp
+./dist/fitlog create "Bench Press" bp
 
 # Log your exercise
-fitlog add bp --sets 3 --reps 8 --weight 5
+./dist/fitlog add bp --sets 3 --reps 8 --weight 5
 ```
+
+**Note**: You can add the output directory (`./dist`) to your system's PATH variable for easier access to the `fitlog` command. OR use the installer from the [releases page](https://github.com/Jay-Karia/fitlog/releases).
 
 ## Documentation
 
