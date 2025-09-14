@@ -10,6 +10,7 @@ This is the roadmap for Fitlog, outlining planned features and improvements.
 - [x] Add optional --distance parameter for time-based exercises
 - [x] Add config option for distance units
 - [ ] Add confimation file exporting a file which already exists
+- [ ] Change the print table format in `fitlog show exercise`
 - [ ] Various bug fixes
 
 **v0.0.4**
