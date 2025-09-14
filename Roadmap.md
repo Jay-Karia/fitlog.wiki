@@ -5,7 +5,7 @@ This is the roadmap for Fitlog, outlining planned features and improvements.
 **v0.0.3**
 
 - [x] Add shorthand flags for options (-r for --reps, ...)
-- [ ] Update the name of the exercise type from "sets" to "weight"
+- [x] Update the name of the exercise type from "sets" to "weight"
 - [x] Make --sets optional for time-based exercises
 - [ ] Add optional --distance parameter for time-based exercises
 - [ ] Add config option for distance units
