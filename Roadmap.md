@@ -9,7 +9,6 @@ This is the roadmap for Fitlog, outlining planned features and improvements.
 - [x] Make --sets optional for time-based exercises
 - [ ] Add optional --distance parameter for time-based exercises
 - [ ] Add config option for distance units
-- [ ] Add `make install` command to Makefile
 - [ ] Various bug fixes
 
 **v0.0.4**
