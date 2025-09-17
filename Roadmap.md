@@ -2,7 +2,7 @@ This is the roadmap for Fitlog, outlining planned features and improvements.
 
 ## Upcoming Features
 
-[x] **v0.0.3**
+**v0.0.3**
 
 - [x] Add shorthand flags for options (-r for --reps, ...)
 - [x] Update the name of the exercise type from "sets" to "weight"
@@ -13,7 +13,7 @@ This is the roadmap for Fitlog, outlining planned features and improvements.
 - [x] Change the print table format in `fitlog show exercise`
 - [x] Various bug fixes
 
-[ ] **v0.0.4**
+**v0.0.4**
 
 - [ ] Show workout logs based on exercise name or shortcut
 - [ ] Add `fitlog edit log` command to modify existing workout entries

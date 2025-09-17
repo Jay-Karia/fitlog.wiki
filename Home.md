@@ -1,7 +1,7 @@
 # Welcome to Fitlog Documentation 📋
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Version](https://img.shields.io/badge/version-0.0.2-blue.svg)](https://github.com/Jay-Karia/fitlog/releases)
+[![Version](https://img.shields.io/badge/version-0.0.3-blue.svg)](https://github.com/Jay-Karia/fitlog/releases)
 
 CLI Workout logger
 
@@ -39,11 +39,16 @@ make
 
 ## Release Information
 
-### Latest Version: 0.0.2
+### Latest Version: 0.0.3
 
-- Added support for configuration management using the `config` command
-- Export the fitlog data into a single JSON file using `export` command
-- Import a JSON file to update the currect fitlog database using `import` command
+- Add shorthand flags for commands to improve usability
+- Update the name of the exercise type from "sets" to "weight"
+- Make --sets optional for time-based exercises
+- Add optional --distance parameter for time-based exercises
+- Add config option for distance units
+- Add confimation file exporting a file which already exists
+- Change the print table format in fitlog show exercise
+- Various bug fixes
 
 [Download Releases](https://github.com/Jay-Karia/fitlog/releases)
 
